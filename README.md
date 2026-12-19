@@ -1,6 +1,6 @@
 # 🛡️ NIDS — Network Intrusion Detection System
 
-A production-ready Network Intrusion Detection System built in Python 3.10+. Captures live network packets, detects attacks using both **Snort-style rules** and **Machine Learning (Isolation Forest)**, and dispatches real-time alerts to multiple channels.
+A production-ready Network Intrusion Detection System built in Python 3.12+. Captures live network packets, detects attacks using both **Snort-style rules** and **Machine Learning (Isolation Forest)**, and dispatches real-time alerts to multiple channels.
 
 ---
 
@@ -76,7 +76,7 @@ nids-project/
 
 ### Prerequisites
 
-- **Python 3.10+**
+- **Python 3.12+**
 - **Administrator/root privileges** (required for raw packet capture)
 - **Npcap** (Windows) or **libpcap** (Linux/macOS)
 
